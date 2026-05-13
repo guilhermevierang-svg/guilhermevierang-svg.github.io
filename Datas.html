@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datas</title>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <h1>Trabalhando com DATAS</h1>
+    <hr>
+    <div id="resultado"></div>
+
+
+    <script type="text/javascript">
+        let saida = ""
+        let hoje = new Date();
+        saida += "<p><b>Data Atual:</b>" + hoje + "</p>";
+        let data = new Date(1999, 11, 18);
+        saida += "<p><b>Data Específico:</b>" + data + "</p>";
+        saida += "<p><b>Ano:</b>" + hoje.getFullYear() + "</p>";
+        saida += "<p><b>Mês:</b>" + (hoje.getMonth() + 1) + "</p>";
+        saida += "<p><b>Dia:</b>" + hoje.getDate() + "</p>";
+        saida += "<p><b>Dia da Semana:</b>" + hoje.getDay() + "</p>";
+        saida += "<p><b>Hora:</b>" + hoje.getHours() + "</p>";
+        saida += "<p><b>Minutos:</b>" + hoje.getMinutes() + "</p>";
+        saida += "<p><b>Segundos:</b>" + hoje.getSeconds() + "</p>";
+        let dia = hoje.getDate();
+        let mes = hoje.getMonth() + 1;
+        let ano = hoje.getFullYear();
+        saida += "<p><b>Data Formatada:</b>" + dia + "/" + mes + "/" + ano + "</p>";
+        let inicio = new Date("2026-05-01");
+        let fim = new Date("2026-05-04");
+        saida += "<p><b>Timestamp inicial:</b>" + inicio.getTime() + "</p>";
+        saida += "<p><b>Timestamp fim:</b>" + fim.getTime() + "</p>";
+        let diferenca = fim.getTime() - inicio.getTime();
+        saida += "<p><b>Timestamp diferença:</b>" + diferenca + "</p>";
+        let emDias = diferenca / (1000 * 60 * 60 * 24);
+        saida += "<p><b>Dias de diferença:</b>" + emDias + "</p>";
+
+        document.getElementById("resultado").innerHTML = saida;
+
+    </script>
+</body>
+
+</html>
